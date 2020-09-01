@@ -58,9 +58,9 @@ var appCache = window.applicationCache;
 switch (appCache.status) {
   case appCache.UNCACHED:
 	pop();
-	document.getElementById('Ttitle').innerHTML='WELCOME TO X-PROJECT:';
+	document.getElementById('Ttitle').innerHTML='WELCOME TO noob:';
 	document.getElementById('Tsubtitle').innerHTML='PLEASE CACHE BEFORE USE!';
-    cachedxp = "false";
+    cachedxp = "true";
     break;
   default:
 	cachedxp = "true";
@@ -136,7 +136,7 @@ function Populate() {
 	document.getElementById('Ttitle').innerHTML='NOTIFICATION:';
 	document.getElementById('Tsubtitle').innerHTML='NO PS4 DETECTED';};
 	} else if (fw.innerHTML.includes("Mac OS")) {
-	fw.innerHTML = ("No PS4 detected"); 
+	fw.innerHTML = (" PS4 detected"); 
 	fw.style.color = "red";
 	fw.onclick = function(){pop();
 	document.getElementById('Ttitle').innerHTML='NOTIFICATION:';
